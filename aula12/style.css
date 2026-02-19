@@ -1,0 +1,37 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    background-color: rgb(216, 215, 215);
+    color: blue;
+}
+
+p{
+    color: red;
+}
+
+.paragrafo{
+    color:yellow;   
+}
+
+section{
+    background-color: brown;
+}
+
+#sobre{
+    background-color: white;
+    margin: 50px;
+    padding: 50px;
+    border: 10px solid red;
+}
+
+#blog{
+    background-color: purple;
+}
+
+#contato{
+    background-color: black;
+}
+

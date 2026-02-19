@@ -1,0 +1,44 @@
+
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    background-color: #f0eded;
+    color: #222222;
+    padding: 20px;
+}
+
+header{
+    background-color: rgb(75,197,75);
+    color: #fff;
+    padding: 50px 0;
+    text-align: center;
+}
+
+hr{
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+a{
+    color: rgb(75,197,75);
+    text-decoration: none;
+}
+
+#sobre,
+#links{
+    border: 1px solid #222221;
+    padding:10px 30px;
+    border-radius: 2px;
+    margin:20px 0;
+}
+
+ul{
+    padding-left: 20px;
+}
+
+footer{
+    text-align: center;
+}

@@ -1,0 +1,28 @@
+/*
+Aqui inicia meu comentário
+*/
+
+
+
+*{
+    margin: 0;
+    padding: 0;
+}
+
+#quadrado{
+    width: 500px;
+    min-height: 200px;
+    background-color: gray;
+    padding: 20px;
+    margin: 50px;
+    border: 10px solid #000;
+    border-radius: 10px;
+}
+
+#quadrado a{
+    color: #f00;
+}
+
+a{
+    color:#000;
+}
